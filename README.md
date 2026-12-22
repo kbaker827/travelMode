@@ -1,4 +1,7 @@
 # travelMode
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Travel mode checks your currently used wifi to disable traffic-heavy applications on metered connections. All tethered connections are assumed to be metered.
 
 ## Currently supported applications
